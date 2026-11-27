@@ -6,7 +6,9 @@ Built by [Thomas Hondo Chacha](https://www.thomashondochacha.co.ke) as an unsoli
 
 ## Live preview
 
-After deployment: `https://arcbridge-school.vercel.app/`
+Live site: `https://arcbridge-school.vercel.app/`
+
+Print-ready one-page-style overview: `https://arcbridge-school.vercel.app/arcbridge-proposal.pdf` (also saved locally as `arcbridge-proposal.pdf`).
 
 ## Run locally
 
