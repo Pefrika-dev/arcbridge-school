@@ -1,14 +1,12 @@
-# Arcbridge School — website proposal
+# Arcbridge School — website
 
-A complete, mobile-first website proposal for **Arcbridge School / Arcbridge Academy**, Nyabisawa, Migori County, Kenya.
+A complete, mobile-first website for **Arcbridge School / Arcbridge Academy**, Nyabisawa, Migori County, Kenya.
 
-Built by [Thomas Hondo Chacha](https://www.thomashondochacha.co.ke) as an unsolicited proposal. There is no invoice and no content in this site that has not come from the school profile supplied for the presentation.
+Built by [Thomas Hondo Chacha](https://www.thomashondochacha.co.ke) as an unsolicited concept. There is no invoice and no content in this site that has not come from the school profile supplied.
 
 ## Live site
 
 Live site: `https://arcbridge-school.vercel.app/`
-
-Print-ready school overview: `https://arcbridge-school.vercel.app/arcbridge-school-overview.pdf` (also saved locally as `arcbridge-school-overview.pdf`). The earlier `arcbridge-proposal.pdf` link remains available for compatibility.
 
 ## Run locally
 
@@ -42,4 +40,4 @@ No stock, AI-generated or third-party photographs are used. The design is intent
 
 ## Contact details note
 
-`arkbridgeschool.ke` did not resolve when this proposal was prepared. `info@arkbridgeschool.ke` is shown as pending activation; `arcbridgeschoolk@gmail.com` is the working enquiry address in the meantime.
+`arkbridgeschool.ke` did not resolve when this site was prepared. `info@arkbridgeschool.ke` is shown as pending activation; `arcbridgeschoolk@gmail.com` is the working enquiry address in the meantime.

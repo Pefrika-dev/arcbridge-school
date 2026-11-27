@@ -1,6 +1,6 @@
 # Photograph sources
 
-No photographs are currently embedded in this proposal. The site uses typography, line icons and a map instead of images so that no stock, generated or unrelated school photographs are presented as Arcbridge School.
+No photographs are currently embedded in this website. The site uses typography, line icons and a map instead of images so that no stock, generated or unrelated school photographs are presented as Arcbridge School.
 
 When the school provides photographs, record each one here before publishing:
 
