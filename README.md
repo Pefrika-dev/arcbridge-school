@@ -29,6 +29,7 @@ node scripts/build.js
 - CBC / CBE breakdown: Playgroup–PP2, Grades 1–3 and Grades 4–6.
 - ICT Hub, foreign languages, small classes, safe campus, transport, meals and co-curricular activities.
 - “Everyday is Our School Open Day” visiting invitation with hours.
+- Top contact bar on every page with the main phone number and official email.
 - Google Map embed for Nyabisawa, click-to-call numbers, email links and Facebook link.
 - Admission and contact forms that open WhatsApp with a pre-filled message. No data is stored.
 - Floating WhatsApp button using `+254 731 733 733`.
@@ -40,4 +41,4 @@ No stock, AI-generated or third-party photographs are used. The design is intent
 
 ## Contact details note
 
-`arkbridgeschool.ke` did not resolve when this site was prepared. `info@arkbridgeschool.ke` is shown as pending activation; `arcbridgeschoolk@gmail.com` is the working enquiry address in the meantime.
+`arcbridgemigoriacademy.sc.ke` is the school's official email domain. `info@arcbridgemigoriacademy.sc.ke` is shown in the top bar and contact page as pending activation; `arcbridgeschoolk@gmail.com` remains the working enquiry address in the meantime.

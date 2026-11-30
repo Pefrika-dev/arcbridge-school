@@ -10,7 +10,7 @@ const site = {
   wa1: '254731733733',
   phone2: '+254 118 949 489',
   wa2: '254118949489',
-  email1: 'info@arkbridgeschool.ke',
+  email1: 'info@arcbridgemigoriacademy.sc.ke',
   email2: 'arcbridgeschoolk@gmail.com',
   facebook: 'https://www.facebook.com/arcbridgeschoolkenya',
   address: 'Nyabisawa, Kakrao Ward, Suna East Constituency, Migori County, Kenya',
@@ -50,6 +50,15 @@ function icon(name, className) {
 
 function wa(message) {
   return 'https://wa.me/' + site.wa1 + '?text=' + encodeURIComponent(message);
+}
+
+function topbar() {
+  return [
+    '<div class="topbar"><div class="container topbar__inner">',
+    '  <a class="topbar__item" href="tel:' + site.phone1.replace(/\s/g, '') + '">' + icon('phone') + '<span>' + site.phone1 + '</span></a>',
+    '  <a class="topbar__item" href="mailto:' + site.email1 + '">' + icon('mail') + '<span>' + site.email1 + '</span></a>',
+    '</div></div>',
+  ].join('\n');
 }
 
 function header() {
@@ -97,6 +106,7 @@ function page(title, description, body) {
     '  <link rel="stylesheet" href="/assets/css/site.css">',
     '  <script src="/assets/js/site.js" defer></script>',
     '</head><body>',
+    topbar(),
     header(),
     '<main id="main">' + body + '</main>',
     footer(),
