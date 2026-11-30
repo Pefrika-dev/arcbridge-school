@@ -115,7 +115,7 @@ const contact = [
   '  <p class="eyebrow">Reach us</p><h2>We are easy to find</h2><p>' + site.road + '</p>',
   '  <p class="detail-row">' + icon('pin') + '<span>' + site.address + '</span></p>',
   '  <p class="detail-row">' + icon('phone') + '<span><a href="tel:' + site.phone1.replace(/\s/g, '') + '">' + site.phone1 + '</a><br><a href="tel:' + site.phone2.replace(/\s/g, '') + '">' + site.phone2 + '</a></span></p>',
-  '  <p class="detail-row">' + icon('mail') + '<span><a href="mailto:' + site.email2 + '">' + site.email2 + '</a><br><span class="muted">' + site.email1 + ' (activates once the domain is configured)</span></span></p>',
+  '  <p class="detail-row">' + icon('mail') + '<span><a href="mailto:' + site.email1 + '">' + site.email1 + '</a></span></p>',
   '  <p class="detail-row">' + icon('clock') + '<span>' + site.hours + '<br><small>Administration: ' + site.adminHours + '</small></span></p>',
   '  <a class="btn btn--primary" href="' + site.mapLink + '" target="_blank" rel="noopener noreferrer">Open directions ' + icon('arrow', 'icon icon--inline') + '</a>',
   '  <a class="btn btn--outline" href="' + site.facebook + '" target="_blank" rel="noopener noreferrer">Facebook page ' + icon('arrow', 'icon icon--inline') + '</a>',

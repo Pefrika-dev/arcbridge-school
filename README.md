@@ -41,4 +41,4 @@ No stock, AI-generated or third-party photographs are used. The design is intent
 
 ## Contact details note
 
-`arcbridgemigoriacademy.sc.ke` is the school's official email domain. `info@arcbridgemigoriacademy.sc.ke` is shown in the top bar and contact page as pending activation; `arcbridgeschoolk@gmail.com` remains the working enquiry address in the meantime.
+`arcbridgemigoriacademy.sc.ke` is the school's official email domain. `info@arcbridgemigoriacademy.sc.ke` is shown in the top bar, contact page and footer; the mailbox activates once the domain is registered and MX records are configured.
